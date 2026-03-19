@@ -1,0 +1,3 @@
+{
+	"extends": "@MY-AI-QA-ASSISTANT/config/tsconfig.base.json"
+}

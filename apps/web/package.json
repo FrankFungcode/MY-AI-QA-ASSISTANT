@@ -1,0 +1,41 @@
+{
+	"name": "web",
+	"version": "0.1.0",
+	"private": true,
+	"scripts": {
+		"dev": "next dev --port 3001",
+		"build": "next build",
+		"start": "next start"
+	},
+	"dependencies": {
+		"@MY-AI-QA-ASSISTANT/ui": "workspace:*",
+		"lucide-react": "catalog:",
+		"next": "^16.2.0",
+		"next-themes": "catalog:",
+		"react": "catalog:",
+		"react-dom": "catalog:",
+		"sonner": "catalog:",
+		"babel-plugin-react-compiler": "^1.0.0",
+		"dotenv": "catalog:",
+		"zod": "catalog:",
+		"@MY-AI-QA-ASSISTANT/env": "workspace:*",
+		"@MY-AI-QA-ASSISTANT/api": "workspace:*",
+		"@MY-AI-QA-ASSISTANT/auth": "workspace:*",
+		"@trpc/tanstack-react-query": "^11.7.2",
+		"@trpc/client": "catalog:",
+		"@trpc/server": "catalog:",
+		"@tanstack/react-query": "^5.90.12",
+		"better-auth": "catalog:",
+		"@tanstack/react-form": "^1.28.0"
+	},
+	"devDependencies": {
+		"@tailwindcss/postcss": "^4.1.18",
+		"@types/node": "^20",
+		"@types/react": "catalog:",
+		"@types/react-dom": "catalog:",
+		"tailwindcss": "catalog:",
+		"typescript": "^5",
+		"@MY-AI-QA-ASSISTANT/config": "workspace:*",
+		"@tanstack/react-query-devtools": "^5.91.1"
+	}
+}
